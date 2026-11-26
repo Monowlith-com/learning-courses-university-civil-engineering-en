@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="420" viewBox="0 0 547.2 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Load path in conceptual design</title><desc>Idealised 12 m simply supported span with uniform line load 12 kN/m and two reactions of 72 kN each.</desc><metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 547.2 302.4 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 113.739429 176.614468 
+L 493.652571 176.614468 
+" clip-path="url(#pe9a051e490)" style="fill: none; stroke: #334155; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 104.2416 194.115064 
+L 113.739429 179.239557 
+L 123.237257 194.115064 
+L 104.2416 194.115064 
+" clip-path="url(#pe9a051e490)" style="fill: none; stroke: #334155; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 484.154743 194.115064 
+L 493.652571 179.239557 
+L 503.1504 194.115064 
+L 484.154743 194.115064 
+" clip-path="url(#pe9a051e490)" style="fill: none; stroke: #334155; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 113.739429 106.422408 
+Q 113.739429 137.892505 113.739429 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 116.139429 162.885551 
+L 113.739429 167.685551 
+L 111.339429 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 161.228571 106.422408 
+Q 161.228571 137.892505 161.228571 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 163.628571 162.885551 
+L 161.228571 167.685551 
+L 158.828571 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 208.717714 106.422408 
+Q 208.717714 137.892505 208.717714 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 211.117714 162.885551 
+L 208.717714 167.685551 
+L 206.317714 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 256.206857 106.422408 
+Q 256.206857 137.892505 256.206857 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 258.606857 162.885551 
+L 256.206857 167.685551 
+L 253.806857 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 303.696 106.422408 
+Q 303.696 137.892505 303.696 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 306.096 162.885551 
+L 303.696 167.685551 
+L 301.296 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 351.185143 106.422408 
+Q 351.185143 137.892505 351.185143 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 353.585143 162.885551 
+L 351.185143 167.685551 
+L 348.785143 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 398.674286 106.422408 
+Q 398.674286 137.892505 398.674286 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 401.074286 162.885551 
+L 398.674286 167.685551 
+L 396.274286 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 446.163429 106.422408 
+Q 446.163429 137.892505 446.163429 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 448.563429 162.885551 
+L 446.163429 167.685551 
+L 443.763429 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 493.652571 106.422408 
+Q 493.652571 137.892505 493.652571 167.685551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 496.052571 162.885551 
+L 493.652571 167.685551 
+L 491.252571 162.885551 
+" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 113.739429 222.739524 
+Q 113.739429 203.960455 113.739429 187.417455 
+" style="fill: none; stroke: #15803d; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 111.339429 192.217455 
+L 113.739429 187.417455 
+L 116.139429 192.217455 
+" style="fill: none; stroke: #15803d; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="113.739429" y="240.054128" transform="rotate(-0 113.739429 240.054128)">72 kN</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 493.652571 222.739524 
+Q 493.652571 203.960455 493.652571 187.417455 
+" style="fill: none; stroke: #15803d; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 491.252571 192.217455 
+L 493.652571 187.417455 
+L 496.052571 192.217455 
+" style="fill: none; stroke: #15803d; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="493.652571" y="240.054128" transform="rotate(-0 493.652571 240.054128)">72 kN</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="303.696" y="89.111489" transform="rotate(-0 303.696 89.111489)">q = 12 kN/m</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="303.696" y="213.803234" transform="rotate(-0 303.696 213.803234)">L = 12 m</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle" x="303.696" y="33.36" transform="rotate(-0 303.696 33.36)">Load path in conceptual design</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe9a051e490">
+   <rect x="82.08" y="45.36" width="443.232" height="205.632"/>
+  </clipPath>
+ </defs>
+</svg>
